@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Bliss - Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Travel Bliss</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Book Your Trip</h2>
+    <form>
+        <label>Name:</label>
+        <input type="text" name="name" placeholder="Enter your full name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email" required>
+
+        <label>Destination:</label>
+        <select name="destination" required>
+            <option value="">-- Select a destination --</option>
+            <option>Maldives</option>
+            <option>Swiss Alps</option>
+            <option>New York</option>
+            <option>Bali</option>
+            <option>Paris</option>
+        </select>
+
+        <label>Travel Type:</label>
+        <div class="radio-group">
+            <label><input type="radio" name="type" value="Solo" required> Solo</label>
+            <label><input type="radio" name="type" value="Couple"> Couple</label>
+            <label><input type="radio" name="type" value="Family"> Family</label>
+        </div>
+
+        <label>Extras:</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="extras" value="Hotel"> Hotel</label>
+            <label><input type="checkbox" name="extras" value="Guide"> Tour Guide</label>
+            <label><input type="checkbox" name="extras" value="Transport"> Transport</label>
+        </div>
+
+        <label>Special Requests:</label>
+        <textarea name="requests" rows="4" placeholder="Any special preferences?"></textarea>
+
+        <input type="submit" value="Book Now">
+    </form>
+</main>
+
+<footer>
+    <p>&copy; 2025 Travel Bliss. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
